@@ -1,0 +1,6 @@
+{
+  "name": "Scriptline",
+  "description": "Verbatim video transcription studio with speaker diarization, timestamps, vocal cues, background sounds, grounded spelling search, and Windows desktop install support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
